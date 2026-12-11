@@ -17,7 +17,7 @@
 
   var USER = "emmettrn";
   // Repos never listed under "More on GitHub" (featured ones are skipped automatically).
-  var HIDE = ["personal-website", "Returns-BookMarklets"];
+  var HIDE = ["personal-website", "Returns-BookMarklets", "Trey_Shaper"];
   var CACHE_KEY = "gh-repos-v1";
   var CACHE_MS = 60 * 60 * 1000; // one hour, keeps us well under GitHub's 60 requests/hour limit
 
